@@ -1,0 +1,11 @@
+
+# Compiled executable
+contact_manager.exe
+contact_manager
+
+# Object files
+*.o
+*.obj
+
+# IDE settings
+.vscode/
